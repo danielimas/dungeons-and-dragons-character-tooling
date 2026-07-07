@@ -2,7 +2,7 @@
 
 Esta carpeta reune guías en Markdown para ayudar a crear personajes de Dungeons & Dragons 2024. La idea es que cada jugador pueda leer una guía corta, elegir una especie y copiar la información importante a su hoja de personaje.
 
-*   Si buscas una referencia rápida sobre cómo jugar, consulta la [Guía rápida de juego](guia-rapida.md).
+*   Si buscas una referencia rápida sobre cómo jugar, consulta la [Guía rápida de juego](guia-rapida.md) y la guía de [Efectos de Estado](efectos-de-estado.md).
 
 ## Como Usar Estas Guías
 1. Elige el concepto de personaje: que quieres jugar, como se ve y que papel tendrá en el grupo.

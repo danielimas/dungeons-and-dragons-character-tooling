@@ -111,4 +111,4 @@ El DM puede darte **Inspiración** cuando interpretas bien a tu personaje o hace
 
 ---
 
-> Con esto tienes lo suficiente para sentarte a la mesa. El resto —dotes, rasgos de clase, objetos mágicos— lo irás aprendiendo sobre la marcha, con la hoja de personaje y el DM como guía.
+> Con esto tienes lo suficiente para sentarte a la mesa. El resto —dotes, rasgos de clase, objetos mágicos o [efectos de estado](efectos-de-estado.md)— lo irás aprendiendo sobre la marcha, con la hoja de personaje y el DM como guía.
